@@ -1,0 +1,20 @@
+{
+  "name": "nostro-proof",
+  "version": "1.0.0",
+  "description": "A Nostro payment signed with two post-quantum signatures (ML-DSA-65 and SLH-DSA-SHA2-128s), and the checks that refuse a tampered copy.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "Nostro",
+  "homepage": "https://nostro-5x7.pages.dev",
+  "bin": {
+    "nostro-proof": "proof.mjs"
+  },
+  "scripts": {
+    "start": "node proof.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
